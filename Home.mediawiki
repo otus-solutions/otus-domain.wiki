@@ -19,4 +19,10 @@ Usuários podem ser habilitados ou desabilitados a qualquer momento.
 
 [[images/management-user-page.png|height="200"]]
 
-Para filtrar seu resultado, utilize o '''Email''' ou '''Nome''' do usuário.
+Para filtrar seu resultado, utilize o '''Email''' ou '''Nome''' do usuário. <br/>
+Usuário Administrador '''não''' pode ser desabilitado.
+
+= Projetos =
+=== Seleção ===
+
+[[images/project-selecion-icon.png|align="left"]]

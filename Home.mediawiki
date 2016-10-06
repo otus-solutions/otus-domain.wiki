@@ -42,8 +42,9 @@ Ao selecionar o projeto desejado será realizada a autenticação do mesmo. Caso
 O Projeto Domain fornece uma interface para controle e Administração de usuários do Projeto Otus.
 
 <pre>
-Para garantir a integridade dos dados o Projeto Otus possui uma base de dados independente. 
-O projeto Domain fornece somente uma interface centralizada para controle dos dados.
+Para garantir a integridade dos dados o Projeto Otus possui uma 
+base de dados independente. O projeto Domain fornece somente uma interface
+centralizada para controle dos dados.
 </pre>
 
 

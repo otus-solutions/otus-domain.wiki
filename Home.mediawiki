@@ -25,4 +25,17 @@ Usuário Administrador '''não''' pode ser desabilitado.
 = Projetos =
 === Seleção ===
 
-[[images/project-selecion-icon.png|align="left"]]
+[[images/project-selecion-icon.png]]
+
+Algumas ações são especificas para um determinado projeto portanto devemos previamente seleciona-lo.
+
+[[images/project-available.png|height="200"]]
+
+Neste momento a conexão entre os projetos será avaliada. Existem dois tipos de Status possíveis:
+
+'''Offline:''' Não foi possivel realizar a comunicação com o projeto. <br />
+'''Online:''' Projeto disponível. <br />
+
+Ao selecionar o projeto desejado será realizada a autenticação do mesmo. Caso a permissão tenha sido revogada, o sistema não permitirá sua seleção.
+
+

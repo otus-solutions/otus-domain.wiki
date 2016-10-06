@@ -23,7 +23,7 @@ Para filtrar seu resultado, utilize o '''Email''' ou '''Nome''' do usuário. <br
 Usuário Administrador '''não''' pode ser desabilitado.
 
 = Projetos =
-=== Seleção ===
+== Seleção ==
 
 [[images/project-selecion-icon.png]]
 
@@ -37,5 +37,13 @@ Neste momento a conexão entre os projetos será avaliada. Existem dois tipos de
 '''Online:''' Projeto disponível. <br />
 
 Ao selecionar o projeto desejado será realizada a autenticação do mesmo. Caso a permissão tenha sido revogada, o sistema não permitirá sua seleção.
+
+== Usuários ==
+O Projeto Domain fornece uma interface para controle e Administração de usuários do Projeto Otus.
+
+<pre>
+Para garantir a integridade dos dados o Projeto Otus possui uma base de dados independente. 
+O projeto Domain fornece somente uma interface centralizada para controle dos dados.
+</pre>
 
 

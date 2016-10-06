@@ -1,0 +1,22 @@
+= Usuários =
+== Cadastramento ==
+Visando facilitar o cadastramento de novos usuários, o sistema Otus Domain fornece todos os recursos para que o próprio usuário realize o seu cadastro.
+
+[[images/login-page.png|height="200"]]
+
+[[images/signup-page.png|height="200"]]
+
+Após o cadastramento, será encaminhado um email de notificação para o administração do Sistema.<br />
+Todos usuários cadastrados possuem seu cadastro bloqueado. <br />
+'''Somente será possivel a utilização após a autorização do responsável pelo Sistema.'''
+
+O Sistema utiliza o email como chave principal para identificação do usuário portanto sempre utilize o email principal pois toda comunicação será feita através deles.
+
+== Ativação / Desativação ==
+
+Para habilitar um usuário deve-se utilizar o menu '''USUÁRIOS'''. <br />
+Usuários podem ser habilitados ou desabilitados a qualquer momento.
+
+[[images/management-user-page.png|height="200"]]
+
+Para filtrar seu resultado, utilize o '''Email''' ou '''Nome''' do usuário.

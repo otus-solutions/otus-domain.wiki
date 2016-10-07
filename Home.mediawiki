@@ -47,6 +47,19 @@ base de dados independente. O projeto Domain fornece somente uma interface
 centralizada para controle dos dados.
 </pre>
 
+== Centros ==
+
+Participantes e outros recursos do Sistema são relacionados diretamente a um centro. O centro é identificado pela sua sigla portanto deve ser unica. Os demais dados são de identificação.
+
+[[images/project-centers.png|height="200"]]
+
+=== Edição ===
+
+Após a adição de um centro, é possivel realizar a edição dos seus dados, exceto sua sigla.
+O botão de editar ira permitir a troca de informações, após realizar as alterações o botão de salvar ira gravar as alterações.
+
+[[images/project-center-edit.png|height="200"]]
+
 == Configurações ==
 
 O Sistema Otus possui uma série de recursos customizáveis, dentre eles, alterações de layout, envio de novos templates etc.

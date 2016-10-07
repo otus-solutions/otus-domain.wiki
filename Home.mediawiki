@@ -90,8 +90,9 @@ A flag Perfil é utilizada para identificar quais templates possuem questões pa
 A remoção de um template irá inviabilizar a adição do mesmo para participantes. Essa deleção '''não é logica''' mas sim física portanto esse recurso deve ser utilizado com extrema cautela.
 
 <pre>
-Caso hajam formulários com o template removido eles não serão afetados. Esse procedimento
-é adotado para evitar perda de dados. Caso o desejo seja a remoção completa, os formulários devem
+Caso hajam formulários com o template removido eles não serão afetados. 
+Esse procedimento é adotado para evitar perda de dados. 
+Caso o desejo seja a remoção completa, os formulários devem
 ser excluidos individualmente.
 </pre>
 

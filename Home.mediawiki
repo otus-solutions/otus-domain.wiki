@@ -47,4 +47,20 @@ base de dados independente. O projeto Domain fornece somente uma interface
 centralizada para controle dos dados.
 </pre>
 
+== Configurações ==
 
+O Sistema Otus possui uma série de recursos customizáveis, dentre eles, alterações de layout, envio de novos templates etc.
+
+===  Templates === 
+
+Um template representa a estrutura de um formulário, suas questões, navegação, regras, imagens etc. Ao enviar esse novo template para o Projeto Otus torna-se possivel utiliza-lo em um novo Formulário de Participante. Para construção de templates utilize a ferramenta [https://github.com/ccem-dev/otus-studio Otus Studio].
+
+====  Envio ====
+
+Ao realizar o envio de novos templates algumas coisas precisam ser previamente identificadas:
+
+* ID Unicos: Templates devem obrigatoriamente possuir identificadores unicos no sistema, isso inclui ids de questões e opções de questões, caso tenham essa opção. Isso ocorre para garantir a integridade da extração de dados.
+
+* Acrônimo \ Sigla : Deve ser unico no Sistema. Evitando conflito com outros templates.
+
+[[images/project-templates.png|height="200"]]

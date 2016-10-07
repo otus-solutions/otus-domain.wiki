@@ -59,8 +59,26 @@ Um template representa a estrutura de um formulário, suas questões, navegaçã
 
 Ao realizar o envio de novos templates algumas coisas precisam ser previamente identificadas:
 
-* ID Unicos: Templates devem obrigatoriamente possuir identificadores unicos no sistema, isso inclui ids de questões e opções de questões, caso tenham essa opção. Isso ocorre para garantir a integridade da extração de dados.
+* '''ID Unicos:''' Templates devem obrigatoriamente possuir identificadores unicos no sistema, isso inclui ids de questões e opções de questões, caso tenham essa opção. Isso ocorre para garantir a integridade da extração de dados.
 
-* Acrônimo \ Sigla : Deve ser unico no Sistema. Evitando conflito com outros templates.
+* '''Acrônimo \ Sigla :''' Deve ser unico no Sistema. Evitando conflito com outros templates.
 
 [[images/project-templates.png|height="200"]]
+
+Ao selecionar um template para envio o sistema ira apresentar os dados do respectivo. Caso os dados estejam corretos utilize o botão de salvar para concluir o processo de envio. O template será apresentado na listagem.
+
+====  Perfil ====
+
+A flag Perfil é utilizada para identificar quais templates possuem questões para identificação de um participante. Essas questões serão disponibilizadas durante a pesquisa de participantes.
+'''Alterações são aplicada imediatamente, sem a necessidade de utilizar o botão de salvar.'''
+
+====  Remoção ====
+
+A remoção de um template irá inviabilizar a adição do mesmo para participantes. Essa deleção '''não é logica''' mas sim física portanto esse recurso deve ser utilizado com extrema cautela.
+
+<pre>
+Caso hajam formulários com o template removido eles não serão afetados. Esse procedimento
+é adotado para evitar perda de dados. Caso o desejo seja a remoção completa, os formulários devem
+ser excluidos individualmente.
+</pre>
+

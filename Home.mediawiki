@@ -70,6 +70,7 @@ Ao selecionar um template para envio o sistema ira apresentar os dados do respec
 ====  Perfil ====
 
 A flag Perfil é utilizada para identificar quais templates possuem questões para identificação de um participante. Essas questões serão disponibilizadas durante a pesquisa de participantes.
+'''Alterações são aplicada imediatamente, sem a necessidade de utilizar o botão de salvar.'''
 
 ====  Remoção ====
 

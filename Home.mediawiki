@@ -1,3 +1,45 @@
+= Configuração Inicial =
+Ao realizar o primeiro acesso ao sistema você será redirecionado para uma pagina de Configuração Inicial. As configurações existentes nessa tela são basicas e essenciais para utilização do Sistema.
+
+=== Administrador ===
+Ao realizar a configuração inicial o Sistema torna obrigatório um usuário administrador. Esse usuário será unico, não poderá ser desabilitado e receberá notificações de comportamento do Sistema por email.
+
+'''Armazene com segurança as informções de acesso para esse usuário'''. <br/><br/>
+
+[[images/configuracao-administrador.png|height="200"]]
+
+=== Repositório ===
+O projeto Otus Domain possui um modelo de armazenamento distribuido. Esse método de armazenamento facilita acesso, performance e backup.
+
+Cada usuário possui sua base de dados que é criada no exato momento em que o mesmo é habilitado no sistema.
+Para realizar o processo o sistema necessita permissão para construir novas bases de dados. Os campos referentes a etapa de configuração de Repositório será responsavel por fornecer essas permissões. <br />
+
+[[images/configuracao-repositorio.png|height="200"]]
+
+'''Nome Base de Dados:''' Base de dados [https://www.mongodb.com/ MongoDB] que possui o usuário que será utilizado para autenticação. Indicamos utilizar a base admin para definição do usuário administrador.<br/>
+'''Servidor:''' Url / IP que será utilizado para acesso ao banco de dados.<br/>
+'''Porta:''' Porta utilizada para acesso ao banco de dados. Default 27017. <br/>
+'''Usuário:''' Username definido para usuário administrador da base de dados.<br/>
+'''Senha:''' Senha definida para usuário administrador da base de dados<br/>
+
+Ao inserir as informações o Sistema ira validar as mesmas. Caso exista algum problema será apresentada uma notificação. Após preencher os campos aguarde alguns instantes para obter a validação pois a velocidade da rede pode influenciar o tempo de resposta.
+
+=== Email ===
+O sistema utiliza emails como padrão de comunicação. É essencial o fornecimento de um serviço de emails válido para realizar essa comunicação.
+
+[[images/configuracao-email.png|height="200"]]
+
+'''Prefixo para Emails:''' O valor informado sera utilizado como assunto em comunicações feitas pelo sistema. Esse recurso é utilizado afim de facilitar filtros e buscas por assuntos relacionados. <br/>
+'''Email:''' Email que será utilizado no serviço.<br/>
+'''Senha:''' Senha para acesso ao serviço de email utilizado.<br/>
+
+''
+Para facilitar a utilização e evitar a necessidade da utilização de um servidor de
+SMTP dedicado, indicamos a utilização de uma conta de email GMAIL.
+Para utilizar esse recurso você deve ativar a utilização de [https://support.google.com/accounts/answer/6010255?hl=pt-BR aplicativos menos seguros].
+''
+
+
 = Usuários =
 == Cadastramento ==
 Visando facilitar o cadastramento de novos usuários, o sistema Otus Domain fornece todos os recursos para que o próprio usuário realize o seu cadastro.
